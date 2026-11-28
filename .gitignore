@@ -1,0 +1,4 @@
+# This repository is an allowlisted public download hub, not the working app checkout.
+*
+!.gitignore
+!README.md
