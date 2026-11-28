@@ -1,0 +1,5 @@
+# Third-party notices
+
+- Monsters & Memories is the property of its respective rights holders. This independent project does not bundle the game client or its artwork.
+- Bundled community reference snapshots contain Monsters & Memories Wiki contributor data, adapted via [Boisteroux/mnm-tools](https://github.com/Boisteroux/mnm-tools) and [Worth the Camp](https://worththecamp.com/). Named markers include community references to [MnM Atlas](https://www.mnmatlas.com/) and code-backed catalog links; individual source records identify upstream attribution. Reference data was reformatted, combined, and may be incomplete. The CC BY-SA data remains under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This separate data license is not restricted by the application license.
+- Packaged Python is redistributed under the Python Software Foundation license in the runtime directory. .NET and WebView2 components retain their respective original licenses and third-party notices.
